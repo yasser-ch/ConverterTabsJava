@@ -1,0 +1,28 @@
+<resources>
+    <style name="Theme.BioConverter" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/neon_green</item>
+        <item name="colorPrimaryVariant">@color/bio_dark</item>
+        <item name="colorOnPrimary">@color/bio_black</item>
+        <item name="android:windowBackground">@color/bio_black</item>
+        <item name="colorSurface">@color/bio_card</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/bio_black</item>
+        <item name="android:navigationBarColor">@color/bio_black</item>
+        <item name="tabStyle">@style/BioTabStyle</item>
+    </style>
+
+    <style name="BioTabStyle" parent="Widget.MaterialComponents.TabLayout">
+        <item name="tabBackground">@color/bio_dark</item>
+        <item name="tabSelectedTextColor">@color/neon_green</item>
+        <item name="tabTextColor">@color/text_secondary</item>
+        <item name="tabIndicatorColor">@color/neon_green</item>
+        <item name="tabIndicatorHeight">3dp</item>
+        <item name="tabTextAppearance">@style/BioTabText</item>
+    </style>
+
+    <style name="BioTabText" parent="TextAppearance.Design.Tab">
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+</resources>

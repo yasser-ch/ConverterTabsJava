@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fond sombre organique -->
+    <color name="bio_black">#060D0A</color>
+    <color name="bio_dark">#0D1F14</color>
+    <color name="bio_card">#112918</color>
+
+    <!-- Accents bioluminescents -->
+    <color name="neon_green">#22C55E</color>
+    <color name="neon_teal">#14B8A6</color>
+    <color name="neon_lime">#84CC16</color>
+    <color name="neon_emerald">#10B981</color>
+
+    <!-- Texte -->
+    <color name="text_primary">#ECFDF5</color>
+    <color name="text_secondary">#6EE7B7</color>
+    <color name="text_muted">#374151</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Glass -->
+    <color name="glass_bio">#1A22C55E</color>
+    <color name="glass_border">#3322C55E</color>
+</resources>
